@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+
+    <script src="index.js"></script>
+
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+
+     <form id="employeAdd">
+  <div class="inputs-row">
+
+    <div class="input-group">
+      <label for="name">Enter Name</label>
+      <input type="text" id="name" required />
+    </div>
+    <div class="input-group">
+      <label for="profession">Enter Profession</label>
+      <input type="text" id="profession" required />
+    </div>
+    
+    <div class="input-group">
+      <label for="age">Enter Age</label>
+      <input type="text" id="age" required />
+    </div>
+  </div>
+
+  <button type="button" onclick="addEmployee()" class="add-btn">Add User</button>
+
+  <div id="message" class="message"></div>
+  <div class="employee-list" id="employeeList">
+    <p>Added Employee</p><br>
+    <p>You have 0 Employees.</p>
+  </div>
+</form>
+
+  </body>
+</html>
